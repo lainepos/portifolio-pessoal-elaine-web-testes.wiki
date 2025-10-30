@@ -1,63 +1,76 @@
-# Especificação Funcional – Sistema de Controle de Escalas Ministeriais
-1. Objetivo
-
+🛠️ Especificação Funcional – Sistema de Controle de Escalas Ministeriais
+📌 1. Objetivo
 Desenvolver uma API REST para gerenciar escalas ministeriais de uma igreja, garantindo que uma mesma pessoa não seja escalada em mais de um evento no mesmo dia.
+
 A aplicação permitirá o controle de ministérios, eventos e pessoas, com autenticação de líderes responsáveis por gerenciar suas escalas.
 
-2. Escopo do Sistema
+🎯 2. Escopo do Sistema
+O sistema tem como objetivos principais:
 
-O sistema tem como objetivo principal:
+Cadastrar ministérios, líderes, pessoas e eventos
 
-Cadastrar ministérios, líderes, pessoas e eventos.
+Gerenciar um calendário mensal com os eventos e escalas associadas
 
-Gerenciar calendário mensal com os eventos e escalas associadas.
+Controlar a disponibilidade das pessoas, impedindo conflitos de escala no mesmo dia
 
-Controlar disponibilidade das pessoas, impedindo conflito de escalas no mesmo dia.
+Fornecer visualização pública (somente leitura) das escalas e eventos
 
-Fornecer visualização pública (somente leitura) das escalas e eventos.
+⚙️ Funcionalidades Principais
+🔐 Autenticação e Controle de Acesso
+Login de líderes de ministério (usuários administradores por ministério)
 
-Funcionalidades Principais:
+Pessoas comuns (não líderes) apenas visualizam suas escalas
 
-Autenticação e Controle de Acesso
+🧱 Cadastro de Entidades
+Ministérios
+Nome
 
-Login de líderes de ministério (usuários administradores por ministério).
+Descrição
 
-Pessoas comuns (não líderes) apenas visualizam suas escalas.
+Líder responsável
 
-Cadastro de Entidades
+Pessoas
+Nome
 
-Ministérios: nome, descrição, líder responsável.
+Telefone
 
-Pessoas: nome, telefone e ministério ao qual pertencem.
+Ministério ao qual pertencem
 
-Eventos: nome, data, horário, descrição, ministério vinculado.
+Eventos
+Nome
 
-Escalas: associação entre pessoas e eventos.
+Data e horário
 
-Calendário
+Descrição
 
-Exibição do calendário mensal, mostrando os eventos cadastrados.
+Ministério vinculado
 
-Possibilidade de criar, editar e excluir eventos (apenas para líderes).
+Escalas
+Associação entre pessoas e eventos
 
-Indicação visual de conflitos (quando tentativa de escalar pessoa em mais de um evento no mesmo dia).
+📅 Calendário
+Exibição do calendário mensal, mostrando todos os eventos cadastrados
 
-Regras de Negócio
+Possibilidade de criar, editar e excluir eventos (restrito a líderes)
 
-Uma pessoa não pode estar em mais de um evento no mesmo dia.
+Indicação visual de conflitos, quando há tentativa de escalar uma pessoa em mais de um evento no mesmo dia
 
-Apenas líderes autenticados podem cadastrar/editar escalas e eventos.
+📏 Regras de Negócio
+Uma pessoa não pode estar em mais de um evento no mesmo dia
 
-Pessoas não líderes só podem visualizar suas escalas (sem edição).
+Apenas líderes autenticados podem cadastrar ou editar escalas e eventos
 
-Cada evento pertence a um único ministério.
+Pessoas não líderes só podem visualizar suas escalas (sem permissão de edição)
 
-Interface Home (Front-end)
+Cada evento pertence a um único ministério
 
-Exibe lista dos ministérios cadastrados.
+🏠 Interface Home (Front-end)
+A tela inicial do sistema deve conter:
 
-Lista das pessoas vinculadas a cada ministério.
+Lista de todos os ministérios cadastrados
 
-Visualização do calendário mensal com eventos.
+Lista das pessoas vinculadas a cada ministério
 
-Botão para criar novos eventos (restrito a líderes).
+Visualização do calendário mensal com os eventos agendados
+
+Botão para criar novos eventos (acesso restrito a líderes)
