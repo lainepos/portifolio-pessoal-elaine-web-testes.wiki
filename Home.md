@@ -44,4 +44,37 @@ A interface principal do sistema apresenta:
 
 ---
 
+-----------------------
+Pré-requisito: o front-end deve estar em execução na porta 4000 (http://localhost:4000).
+
+0. Iniciar o front-end (exemplo)
+
+No diretório do projeto front-end (separado), rode:
+
+```powershell
+npm install
+npm start
+```
+
+1. Instalar dependências do backend:
+
+```powershell
+npm install
+```
+
+2. Iniciar o servidor backend:
+
+```powershell
+npm start
+```
+
+Observação: por padrão o backend está configurado para permitir CORS somente para `http://localhost:4000`. Se o seu front estiver em outra origem, ajuste `src/index.js` ou use `origin: '*'` em desenvolvimento.
+
+O Swagger UI ficará disponível em `http://localhost:3000/api-docs` e a API em `http://localhost:3000/api`.
+
+Observações
+-----------
+- Há um usuário seed inicial: `leader1` / `password`.
+- A persistência atualmente é em memória (reiniciar o servidor zera os dados). Para produção, migrar para um banco persistente.
+
 > Este projeto é voltado para uso interno da igreja e busca promover organização, clareza e eficiência na gestão das escalas ministeriais.
