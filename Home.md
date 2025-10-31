@@ -2,6 +2,12 @@
 
 Este projeto tem como objetivo facilitar a organização das escalas ministeriais da minha igreja, garantindo que nenhuma pessoa seja escalada em mais de um evento no mesmo dia.
 
+APIS: https://github.com/lainepos/portifolio-pessoal-elaine
+
+WEB: https://github.com/lainepos/portifolio-pessoal-elaine-web
+
+Automação de Testes: https://github.com/lainepos/portifolio-pessoal-elaine-web-testes
+
 ---
 
 ## 📌 Escopo Inicial
