@@ -45,36 +45,44 @@ A interface principal do sistema apresenta:
 ---
 
 -----------------------
-Pré-requisito: o front-end deve estar em execução na porta 4000 (http://localhost:4000).
+# 🚀 Instruções de Execução do Projeto
 
-0. Iniciar o front-end (exemplo)
+## ✅ Pré-requisitos
 
-No diretório do projeto front-end (separado), rode:
+- O front-end deve estar em execução na porta `4000`: [http://localhost:4000](http://localhost:4000)
 
-```powershell
+---
+
+## 🖥️ Iniciar o Front-end
+
+No diretório do projeto front-end (separado), execute os comandos:
+
+```bash
 npm install
 npm start
-```
-
-1. Instalar dependências do backend:
-
-```powershell
+🛠️ Iniciar o Back-end
+Instalar dependências:
+bash
 npm install
-```
-
-2. Iniciar o servidor backend:
-
-```powershell
+Iniciar o servidor:
+bash
 npm start
-```
+⚠️ Por padrão, o back-end está configurado para permitir CORS somente para http://localhost:4000. Se o front-end estiver em outra origem, ajuste o arquivo src/index.js ou utilize origin: '*' durante o desenvolvimento.
 
-Observação: por padrão o backend está configurado para permitir CORS somente para `http://localhost:4000`. Se o seu front estiver em outra origem, ajuste `src/index.js` ou use `origin: '*'` em desenvolvimento.
+📚 Documentação da API
+Swagger UI: http://localhost:3000/api-docs
 
-O Swagger UI ficará disponível em `http://localhost:3000/api-docs` e a API em `http://localhost:3000/api`.
+Endpoint da API: http://localhost:3000/api
 
-Observações
------------
-- Há um usuário seed inicial: `leader1` / `password`.
-- A persistência atualmente é em memória (reiniciar o servidor zera os dados). Para produção, migrar para um banco persistente.
+🧪 Observações
+Usuário seed inicial disponível:
 
-> Este projeto é voltado para uso interno da igreja e busca promover organização, clareza e eficiência na gestão das escalas ministeriais.
+Usuário: leader1
+
+Senha: password
+
+A persistência de dados é feita em memória:
+
+Reiniciar o servidor zera todos os dados.
+
+Para uso em produção, recomenda-se migrar para um banco de dados persistente.
