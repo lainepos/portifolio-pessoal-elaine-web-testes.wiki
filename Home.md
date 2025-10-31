@@ -42,7 +42,7 @@ A interface principal do sistema apresenta:
 - Visualização do **calendário mensal** com os eventos agendados
 - Botão para **criar novos eventos** (acesso restrito a líderes)
 
----
+
 
 -----------------------
 # 🚀 Instruções de Execução do Projeto
@@ -60,6 +60,7 @@ No diretório do projeto front-end (separado), execute os comandos:
 ```bash
 npm install
 npm start
+
 🛠️ Iniciar o Back-end
 Instalar dependências:
 bash
@@ -67,13 +68,18 @@ npm install
 Iniciar o servidor:
 bash
 npm start
+
 ⚠️ Por padrão, o back-end está configurado para permitir CORS somente para http://localhost:4000. 
 Se o front-end estiver em outra origem, ajuste o arquivo src/index.js ou utilize origin: '*' durante o desenvolvimento.
+
+-----------------------
 
 📚 Documentação da API
 Swagger UI: http://localhost:3000/api-docs
 
 Endpoint da API: http://localhost:3000/api
+
+-----------------------
 
 🧪 Observações
 Usuário seed inicial disponível:
