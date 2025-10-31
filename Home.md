@@ -67,7 +67,8 @@ npm install
 Iniciar o servidor:
 bash
 npm start
-⚠️ Por padrão, o back-end está configurado para permitir CORS somente para http://localhost:4000. Se o front-end estiver em outra origem, ajuste o arquivo src/index.js ou utilize origin: '*' durante o desenvolvimento.
+⚠️ Por padrão, o back-end está configurado para permitir CORS somente para http://localhost:4000. 
+Se o front-end estiver em outra origem, ajuste o arquivo src/index.js ou utilize origin: '*' durante o desenvolvimento.
 
 📚 Documentação da API
 Swagger UI: http://localhost:3000/api-docs
