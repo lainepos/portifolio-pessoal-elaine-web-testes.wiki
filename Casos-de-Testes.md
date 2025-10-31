@@ -1,5 +1,7 @@
 # ✅ Planejamento de Testes – Sistema de Controle de Escalas Ministeriais
 
+**Testes baseados nas regras de negócios -> Cheking**
+
 | ID    | Caso de Teste                                      | Pré-condição                                                   | Passos (resumido)                                                                 | Resultado Esperado                                                                 |
 |-------|-----------------------------------------------------|----------------------------------------------------------------|-----------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
 | FE01  | Validar login com usuário e senha válidos           | App aberto em http://localhost:4000, usuário existe            | Preencher usuário/senha → Enviar                                                 | Navega para dashboard; token salvo (localStorage/session); mensagem de sucesso     |
